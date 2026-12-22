@@ -1,0 +1,4 @@
+interface:
+  display_name: "实景成徽"
+  short_description: "从实景寻找与校徽及标志吻合的轮廓，按音乐节奏完成描线与归位动画"
+  default_prompt: "用 $match-cut-emblem 分析我的参考短片，找出能直接映射到标志的实景轮廓，并制作一支逐笔成形的短片。"
