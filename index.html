@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#120f17">
+<title>一笔成凤 · 港中深校徽短片 | 实景成徽</title>
+<meta name="description" content="香港中文大学（深圳）校徽动画创作练习。观看 42 秒横屏成片，从校园拱门、黑天鹅和图书馆座椅，看实景如何逐笔接成飞凤。">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--cream:#fff5e1;--dim:#bcb3c4;--gold:#edcc8b;--border:#ffffff20}
+body{margin:0;background:radial-gradient(ellipse 80% 78% at 24% 10%,#2a1d32,transparent),#110f14;color:var(--cream);font:15px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;min-height:100svh}
+main{width:min(1210px,93%);margin:auto;padding:clamp(20px,4.8vh,65px) 0 22px}
+a{color:inherit;text-decoration:none}a:hover{color:var(--gold)}button{background:none;cursor:pointer;border:0;color:inherit;padding:0;font:inherit;text-align:inherit}a:focus-visible,button:focus-visible,video:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+header,footer,nav,.meta,.back{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.back{color:var(--gold);justify-content:flex-start;width:fit-content;font-size:13px}
+header{margin:22px 0 24px}
+h1{font:600 clamp(33px,3.3vw,50px)/1.25 "Songti SC","Noto Serif CJK SC",serif;letter-spacing:.075em;margin:0}
+.meta{align-items:baseline;justify-content:flex-start;gap:20px;color:var(--dim);font-size:14px}
+.meta h1{color:var(--cream)}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) 268px;align-items:center;gap:clamp(19px,2.25vw,36px)}
+.screen{position:relative;border-radius:12px;isolation:isolate;overflow:hidden;aspect-ratio:16/9;background:#070609;box-shadow:0 12px 36px #0003}
+video{width:100%;height:100%;display:block;object-fit:contain}
+#start{position:absolute;left:5%;bottom:8%;background:var(--cream);color:#271c26;border-radius:28px;display:flex;align-items:center;gap:10px;padding:13px 21px;font-weight:600;box-shadow:0 2px 22px #0006;transition:background .15s}
+#start:hover{background:var(--gold)}#start[hidden]{display:none}
+#start svg{width:14px}
+.runtime{color:var(--gold);font:13px/1.5 ui-monospace,Menlo,monospace;letter-spacing:.02em}
+nav{gap:0;flex-direction:column;align-items:stretch}
+nav button{position:relative;display:flex;align-items:center;gap:14px;padding:clamp(8px,.85vw,13px) 8px;border-top:1px solid var(--border)}
+nav button:first-child{border-top:none}
+nav img{width:34%;max-width:94px;aspect-ratio:16/9;object-fit:cover;border-radius:5px;opacity:.84}
+nav button:is(:hover,[aria-current=true]){color:var(--gold)}
+nav button:is(:hover,[aria-current=true]) img{opacity:1;outline:1.5px solid var(--gold)}
+nav time{display:block;color:var(--dim);font:12px/1.4 ui-monospace,Menlo,monospace;margin-bottom:3px}
+nav button[aria-current=true] time{color:var(--gold)}
+footer{border-top:1px solid var(--border);margin-top:clamp(18px,3.25vh,36px);padding-top:18px;color:var(--dim);font-size:13px;flex-wrap:wrap}
+footer a{color:var(--cream)}
+@media(max-width:960px){
+main{width:min(91.5%,760px)}
+header{margin:18px 0}.meta{display:block}.meta span{display:block;margin-top:4px;font-size:12px}
+.stage{display:block}
+nav{display:grid;grid-template-columns:1fr 1fr;gap:0 15px;margin-top:15px}nav button{padding:12px 0;gap:9px;font-size:14px}nav button:nth-child(2){border-top:none}nav img{width:34%}
+}
+@media(max-width:560px){
+header{align-items:flex-start;position:relative}.meta h1{font-size:31px} .runtime{font-size:12px;margin-top:8px}#start{font-size:13px;padding:9px 15px;gap:6px}#start svg{width:11px}
+nav{gap:0 11px}nav button{font-size:12px;gap:8px;letter-spacing:-.2px}nav time{font-size:11px}nav img{width:32%}footer{font-size:12px}.back{font-size:12px}.screen{border-radius:7px}
+}
+@media(max-width:370px){nav{grid-template-columns:1fr}nav button:nth-child(2){border-top:1px solid var(--border)}nav img{width:80px}}
+</style>
+<main>
+<a class="back" href="https://github.com/H-YHJ/match-cut-emblem#readme"><span aria-hidden="true">←</span> 实景成徽 · GitHub</a>
+<header>
+<div class="meta"><h1>一笔成凤</h1><span>香港中文大学（深圳）校徽短片 · 回忆版</span></div>
+<span class="runtime">00:42</span>
+</header>
+<div class="stage">
+<div class="screen">
+<video id="film" aria-label="一笔成凤 · 回忆版，42 秒校徽动画" controls playsinline preload="metadata" poster="media/memory-cover.jpg" src="media/cuhksz-memory.mp4"><a href="media/cuhksz-memory.mp4">观看横屏原片</a></video>
+<button id="start" aria-label="播放全片" hidden><svg aria-hidden="true" viewBox="0 0 30 32" fill="currentColor"><path d="M4 3 Q4 1 6 2 L27 14 Q30 16 27 18 L6 30 Q4 31 4 29Z"/></svg>播放全片</button>
+</div>
+<nav aria-label="跳到指定镜头">
+<button data-t="0"><img alt="" src="media/gate.jpg"><span><time>00:00</time>拱门勾出盾形</span></button>
+<button data-t="5.32"><img alt="" src="media/lattice.jpg"><span><time>00:05</time>窗棂卷成凤冠</span></button>
+<button data-t="9.70"><img alt="" src="media/swan.jpg"><span><time>00:10</time>天鹅化作凤身</span></button>
+<button data-t="14.08"><img alt="" src="media/ring.jpg"><span><time>00:14</time>圆环收成凤眼</span></button>
+<button data-t="21.39"><img alt="" src="media/seat.jpg"><span><time>00:21</time>座椅接成卷羽</span></button>
+<button data-t="27.72"><img alt="" src="media/print.jpg"><span><time>00:28</time>木刻转为紫金</span></button>
+</nav>
+</div>
+<footer><span>1920 × 1080　·　60 fps</span><a href="media/cuhksz-memory.mp4" download>下载横屏原片 · 59.4 MiB ↓</a><a href="https://github.com/H-YHJ/match-cut-emblem/blob/main/docs/credits.md">创作说明与署名 ↗</a></footer>
+</main>
+<script>
+const film=document.querySelector('#film'),start=document.querySelector('#start')
+const chapters=[...document.querySelectorAll('nav button')]
+function highlight(t){
+ let active=chapters[0]
+ for(const b of chapters)if(t>=Number(b.dataset.t)-.02)active=b
+ for(const b of chapters)b.setAttribute('aria-current',String(active===b))
+}
+function playFrom(t){
+ const u=new URL(location.href)
+ if(t)u.searchParams.set('t',String(t))
+ else u.searchParams.delete('t')
+ history.replaceState(null,'',u)
+ film.controls=true
+ start.hidden=true
+ film.currentTime=t
+ highlight(t)
+ film.play().catch(()=>{film.controls=true})
+}
+for(const b of chapters)b.addEventListener('click',()=>playFrom(Number(b.dataset.t)))
+film.addEventListener('timeupdate',()=>highlight(film.currentTime))
+film.addEventListener('play',()=>{film.controls=true;start.hidden=true})
+start.addEventListener('click',()=>playFrom(0))
+film.addEventListener('click',()=>{if(!film.controls)playFrom(0)})
+const t=Math.max(0,Math.min(41.9,Number(new URLSearchParams(location.search).get('t'))||0))
+highlight(t)
+if(t>0)playFrom(t)
+else{film.controls=false;start.hidden=false}
+</script>
+</html>
